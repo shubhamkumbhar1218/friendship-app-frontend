@@ -35,7 +35,7 @@ const [name, setName] = useState("");
   setYes(true);
   setShowConfetti(true);
 
-  await axios.post("https://friendship-app-yrja.onrender.com", {
+  await axios.post("https://friendship-app-yrja.onrender.com/api/response", {
     name: name,
     answer: "YES",
     userAgent: navigator.userAgent,
@@ -56,7 +56,7 @@ const [name, setName] = useState("");
 
       setBroken(true);
 
-      axios.post("https://friendship-app-yrja.onrender.com", {
+      axios.post("https://friendship-app-yrja.onrender.com/api/response", {
   name: name,
   answer: "NO",
   userAgent: navigator.userAgent,
