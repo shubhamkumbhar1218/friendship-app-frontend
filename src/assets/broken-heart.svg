@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180">
+<path fill="#ff1744"
+d="M90 160
+L20 85
+C-10 45 20 0 60 20
+C75 28 85 45 90 55
+C95 45 105 28 120 20
+C160 0 190 45 160 85
+Z"/>
+<polyline points="92,30 75,75 95,75 80,130"
+fill="none"
+stroke="#fff"
+stroke-width="7"/>
+</svg>
