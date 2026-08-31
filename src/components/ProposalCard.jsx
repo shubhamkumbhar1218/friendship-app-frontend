@@ -155,7 +155,7 @@ const [name, setName] = useState("");
 
       <p className="subtitle">
 
-      You are amazing 😊
+      Because You are amazing 😊
 
       </p>
 
